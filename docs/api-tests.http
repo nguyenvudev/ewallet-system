@@ -1,0 +1,68 @@
+### Biến toàn cục
+@baseUrl = http://localhost:5000
+@token = <paste_your_token_here>
+
+### 1. Đăng ký tài khoản
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Nguyen Van A",
+  "email": "user_a@test.com",
+  "password": "Password@123",
+  "dateOfBirth": "1995-06-15"
+}
+
+###
+
+### 2. Đăng nhập
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "user_a@test.com",
+  "password": "Password@123"
+}
+
+###
+
+### 3. Xem ví
+GET {{baseUrl}}/api/wallet
+Authorization: Bearer {{token}}
+
+###
+
+### 4. Nạp tiền 1 triệu
+POST {{baseUrl}}/api/wallet/deposit
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "amount": 1000000,
+  "description": "Nạp tiền lần đầu"
+}
+
+###
+
+### 5. Chuyển tiền (thay account number)
+POST {{baseUrl}}/api/transaction/transfer
+Authorization: Bearer {{token}}
+Content-Type: application/json
+X-Idempotency-Key: 550e8400-e29b-41d4-a716-446655440000
+
+{
+  "receiverAccountNumber": "EW-2024123456",
+  "amount": 200000,
+  "description": "Chuyển tiền bạn bè"
+}
+
+###
+
+### 6. Lịch sử giao dịch
+GET {{baseUrl}}/api/transaction/history?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+###
+
+### 7. Health check
+GET {{baseUrl}}/health

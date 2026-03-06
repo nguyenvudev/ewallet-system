@@ -1,0 +1,15 @@
+D:\ewallet-system\ewallet-system\src\EWallet.Application\bin\Debug\net8.0\EWallet.Application.deps.json
+D:\ewallet-system\ewallet-system\src\EWallet.Application\bin\Debug\net8.0\EWallet.Application.dll
+D:\ewallet-system\ewallet-system\src\EWallet.Application\bin\Debug\net8.0\EWallet.Application.pdb
+D:\ewallet-system\ewallet-system\src\EWallet.Application\bin\Debug\net8.0\EWallet.Domain.dll
+D:\ewallet-system\ewallet-system\src\EWallet.Application\bin\Debug\net8.0\EWallet.Domain.pdb
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.csproj.AssemblyReference.cache
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.AssemblyInfoInputs.cache
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.AssemblyInfo.cs
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.csproj.CoreCompileInputs.cache
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet..4F4F6FF1.Up2Date
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.dll
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\refint\EWallet.Application.dll
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\EWallet.Application.pdb
+D:\ewallet-system\ewallet-system\src\EWallet.Application\obj\Debug\net8.0\ref\EWallet.Application.dll

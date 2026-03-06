@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/EWallet.sln", "--configuration", "Debug"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "🐳 Start Docker (DB + Redis only)",
+      "type": "shell",
+      "command": "docker-compose up db redis -d",
+      "problemMatcher": []
+    },
+    {
+      "label": "🧪 Run Tests",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["test", "${workspaceFolder}/EWallet.sln", "--logger", "console;verbosity=normal"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "📦 EF Migration Update",
+      "type": "shell",
+      "command": "dotnet ef database update --project src/EWallet.Infrastructure --startup-project src/EWallet.API",
+      "problemMatcher": []
+    }
+  ]
+}
